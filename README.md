@@ -44,7 +44,7 @@ To design an intuitive mobile application that connects students who have lost b
 ![Report Found](<06 - Report found.png>)
 
 ## 🔗 Figma Prototype
-[**Figma Link:** Add your Figma prototype URL here.](https://www.figma.com/proto/kcGOX7RdUivHHdJr6iSs7z/Untitled?node-id=10-76&t=IVs9aJA4ypiDH9WX-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=10%3A21)
+[**Figma Link:** Figma prototype URL.](https://www.figma.com/proto/kcGOX7RdUivHHdJr6iSs7z/Untitled?node-id=10-26&p=f&t=1P1QKAHnAYWlgncJ-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=10%3A21)
 
 ## 👩‍💻 Designed By
 **Anuja Sunil Patil**
